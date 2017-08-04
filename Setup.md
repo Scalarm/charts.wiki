@@ -3,7 +3,7 @@
 ## Requirements
 
 1. Kubernetes
-2. Helm 
+2. Helm - https://github.com/kubernetes/helm
 
 ## Download
 
