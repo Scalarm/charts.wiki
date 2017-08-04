@@ -7,7 +7,7 @@
 
 ## Download
 
-Download scalarm from Scalarm/charts repo
+Download scalarm from https://github.com/Scalarm/charts
 
 ## Installation
 
