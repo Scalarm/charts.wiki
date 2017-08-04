@@ -39,7 +39,7 @@ kubectl describe svc <scalarm-service-name>
 https://NODEIP:NODEPORT
 ```
 
-#### Create user
+### Create user
 ```
 #exec container in bash
 kubectl exec -it <scalarm-pod-name> bash
