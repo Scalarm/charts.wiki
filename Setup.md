@@ -44,12 +44,7 @@ https://NODEIP:NODEPORT
 #exec container in bash
 kubectl exec -it <scalarm-pod-name> bash
 #open rails console and create user: login=scalarm password=scalarm
-rails c
-#then
-u = ScalarmUser.new(login: 'scalarm')
-u.password = 'scalarm'
-u.save
-exit
+rails r "u = ScalarmUser.new(login: 'scalarm'); u.password = 'scalarm'; u.save"
 ```
 Now sign in using basic auth 
 
