@@ -37,16 +37,8 @@ kubectl describe svc <scalarm-service-name>
 #### Open scalarm login page:
 ```
 https://NODEIP:NODEPORT
+#sign in with login and password from values.yaml
 ```
-
-### Create user
-```
-#exec container in bash
-kubectl exec -it <scalarm-pod-name> bash
-#open rails console and create user: login=scalarm password=scalarm
-rails r "u = ScalarmUser.new(login: 'scalarm'); u.password = 'scalarm'; u.save"
-```
-Now sign in using basic auth 
 
 ## Changes
 
