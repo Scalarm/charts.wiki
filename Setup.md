@@ -25,6 +25,8 @@ helm install scalarm
 
 ## Using
 
+1. NodePort
+
 ### Get node ip:
 ```
 #get ip from label "Node"
