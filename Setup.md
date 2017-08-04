@@ -25,21 +25,21 @@ helm install scalarm
 
 ## Using
 
-1. NodePort
+### NodePort
 
-### Get node ip:
+#### Get node ip:
 ```
 #get ip from label "Node"
 kubectl describe pod <scalarm-pod-name>
 #get node port
 kubectl describe svc <scalarm-service-name> 
 ```
-### Open scalarm login page:
+#### Open scalarm login page:
 ```
 https://NODEIP:NODEPORT
 ```
 
-### Create user
+#### Create user
 ```
 #exec container in bash
 kubectl exec -it <scalarm-pod-name> bash
