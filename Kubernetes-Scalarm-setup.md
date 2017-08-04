@@ -43,7 +43,7 @@ https://NODEIP:NODEPORT
 kubectl exec -it <scalarm-pod-name> bash
 #open rails console and create user: login=scalarm password=scalarm
 rails c
-# then
+#then
 u = ScalarmUser.new(login: 'scalarm')
 u.password = 'scalarm'
 u.save
