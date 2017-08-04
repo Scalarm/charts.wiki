@@ -27,7 +27,7 @@ helm install scalarm
 
 ### NodePort
 
-#### Get node ip:
+#### Get node ip and node port:
 ```
 #get ip from label "Node"
 kubectl describe pod <scalarm-pod-name>
